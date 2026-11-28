@@ -1,6 +1,6 @@
 # Persuasão aplicada à novelinha (método @renanmsap)
 
-Destilado das 5 aulas da Biblioteca de Ângulos + bibliotecas de Provas e Objeções (fonte bruta em `material/renan/`). Só o que serve para TROCAR ÂNGULO de uma novelinha do Segredo da Insulina. Nada aqui libera mexer em E7, E8 ou no CTA.
+Destilado das aulas da Biblioteca de Ângulos + bibliotecas de Provas e Objeções (fonte bruta em `material/renan/`). A aula 06 atualiza a aula 03: a estrutura não se embaralha; o ângulo é a lente. Só o que serve para TROCAR ÂNGULO de uma novelinha do Segredo da Insulina. Nada aqui libera mexer em E7, E8 ou no CTA.
 
 ## 1. A novelinha já é um anúncio "completo" de problema
 Renan: o erro nº 1 é pular do problema direto pro produto. A solução (mecanismo) tem que vir no meio. O esqueleto E1–E13 já segue a ordem certa, por isso ele é fixo:
@@ -40,7 +40,7 @@ Escolha UMA objeção principal que o ângulo ataca e dê a ela uma fala a mais 
 
 | Objeção (voz dela) | Por baixo | Como quebrar na novelinha | Onde |
 |---|---|---|---|
-| "Já tentei de tudo e nada funcionou" | Experiência ruim real | Validar a tentativa e mostrar POR QUE falhou (insulina alta tranca). | E5 + ponte E7 |
+| "Já tentei de tudo e nada funcionou" | Experiência ruim real | Nomeie o método E o porquê: a insulina trancou. Lista sem causa não quebra. Ruim: "fiz academia, tomei shake, cortei pão." Bom: "o shake segurou uma semana, aí a fome voltava, porque a insulina tava alta e trancava de novo." | E5 + ponte E7 |
 | "Depois dos 40 é normal, é a idade" | Resignação | Mentora da mesma idade que resolveu. | E6 |
 | "Isso não funciona" | Ceticismo | Mecanismo elo por elo (E7) + "eu também não acreditei". | ponte E7 / E9 |
 | "Não tenho tempo" | Dedicação | "De manhã, menos que um café." | E8/E9 |
@@ -73,3 +73,11 @@ Antes de reescrever, decida: ângulo (dado) + nível + prova + objeção + benef
 
 ## 7. Analogia como prova
 "Analogia é usar algo que a pessoa já entende para explicar o que ela não entende." A chave do E7 é a analogia da oferta. Ângulos de analogia criam uma imagem NOVA na ponte e no E13 e mantêm a chave no E7 intacta.
+
+## 8. Aula 06: quatro regras da novelinha
+Da aula de volume, só isto muda como se escreve. A ordem E1–E13 continua fixa.
+
+1. **Uma função, uma frase falada.** Problema, causa, consequência e "o que resolve" cabem em 1–3 frases faladas. A cena emocional fica. A explicação sai. Se o bloco virou aula, está longo.
+2. **Uma causa só.** A insulina é o único motivo de dieta, shake e academia falharem. Sem tireoide, cortisol, menopausa ou um segundo mecanismo no mesmo roteiro.
+3. **"Já tentei" nomeia o porquê.** E5 diz o método e por que falhou (a insulina trancou). Ver a linha dessa objeção em §3.
+4. **Limitação criativa.** Antes de escrever, uma pergunta só: que situação desta mulher prova ESTE ângulo. A ideia nasce presa nessa pergunta. Não abra o universo.
